@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chat - Hadamy digiuna</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="chat-container">
+        <div class="chat-header">
+            <h1>Chat</h1>
+            <p class="bot-name">Hadamy digiuna</p>
+        </div>
+        
+        <div class="chat-messages" id="chatMessages">
+            <div class="message bot-message">
+                <p>Ciao! Sono Hadamy digiuna. Come posso aiutarti?</p>
+            </div>
+        </div>
+        
+        <div class="chat-input-container">
+            <input 
+                type="text" 
+                id="messageInput" 
+                class="chat-input" 
+                placeholder="Scrivi un messaggio..."
+                autocomplete="off"
+            >
+            <button id="sendBtn" class="send-button">Invia</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
